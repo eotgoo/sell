@@ -1,0 +1,67 @@
+{
+    "products": [
+        {
+            "id": "1",
+            "name": "Y50 Wireless Bluetooth Headphones Hifi Stereo Noise.cancelling Earbuds In Ear Touch Headsets Music Sport Earbuds For Smartphones",
+            "image": "assets/images/p-11.webp",
+            "price": "300$",
+            "category": 1
+        },
+        {
+            "id": "2",
+            "name": "iPhone 15 128GB Blue – iStudio Online Store",
+            "image": "assets/images/p-13.webp",
+            "price": "118$",
+            "category": 1
+        },
+        {
+            "id": "3",
+            "name": "Spring Men's Shoes New Breathable Work Safety Shoes Trendy Versatile Non-slip Sports Comfortable Eva Insoles Rubber Upper",
+            "image": "assets/images/p-3.avif",
+            "price": "32$",
+            "category": 1
+        },
+        {
+            "id": "4",
+            "name": "E27 Bulb Camera 4X Digital Zoom AI Human Motion Detect Full Color Night Vision Surveillance Camera APP Yiiot",
+            "image": "assets/images/p-4.avif",
+            "price": "32$",
+            "category": 1
+        },
+        {
+            "id": "5",
+            "name": "Simulation Rabbit animal models toys figurine small hare forest wild animals plastic Decoration educational toy Gift For Kidst",
+            "image": "assets/images/p-5.avif",
+            "price": "THB72.5",
+            "category": 1
+        },
+        {
+            "id": "6",
+            "name": "Fur Fur Today'S Mood: Sunny Series Blind Box Toys Mystery Box Cute Action Figure Desktop Ornament Modele Kawaii Girl Toys Gifts",
+            "image": "assets/images/p-8.avif",
+            "price": "THB72.5",
+            "category": 2
+        },
+        {
+            "id": "7",
+            "name": "Original Pop Mart Anime Figures Molly Figurine Anniversary Sculpture Classic Return 2 Series Figure Pvc Birthday Gift For Kids",
+            "image": "assets/images/p-7.avif",
+            "price": "THB72.5",
+            "category": 2
+        },
+        {
+            "id": "8",
+            "name": "Authentic Blind Box Molly Anniversary Sculpture Classic Return Series Blind Box Handmade Desktop Decoration Trendy Toy Gifts",
+            "image": "assets/images/p-6.avif",
+            "price": "THB72.5",
+            "category": 2
+        },
+        {
+            "id": "9",
+            "name": "New Labubu The Monsters Have A Seat Series Action Figure Pink Green Purple Doll Anime Figurine Model Statue Collectible Toy Gift",
+            "image": "assets/images/p-9.avif",
+            "price": "THB72.5",
+            "category": 2
+        }
+    ]
+}

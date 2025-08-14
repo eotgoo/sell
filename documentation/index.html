@@ -1,0 +1,194 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<head lang="en">
+	<meta http-equiv="content-type" content="text/html;charset=utf-8">
+	<title>Cosmic Gate Documentation </title>
+	<!-- Framework CSS -->
+	<link rel="stylesheet" href="assets/blueprint-css/screen.css" type="text/css" media="screen, projection">
+	<link rel="stylesheet" href="assets/blueprint-css/print.css" type="text/css" media="print">
+	<!--[if lt IE 8]><link rel="stylesheet" href="assets/blueprint-css/ie.css" type="text/css" media="screen, projection"><![endif]-->
+	<link rel="stylesheet" href="assets/blueprint-css/plugins/fancy-type/screen.css" type="text/css" media="screen, projection">
+	<style type="text/css" media="screen">
+		p, table, hr, .box { margin-bottom:25px; }
+		.box p { margin-bottom:10px; }
+		code {
+  font-family: Consolas,"courier new";
+  color: crimson;
+  background-color: #f1f1f1;
+  padding: 2px;
+  font-size: 105%;
+}
+	</style>
+</head>
+
+
+<body>
+	<div class="container">
+	
+		<h3 class="center alt">&ldquo;Cosmic Sell&rdquo; Documentation by &ldquo;Promhuad&rdquo; v1.0</h3>
+		
+		<hr>
+		
+		<h1 class="center">&ldquo;Cosmic Sell&rdquo;</h1>
+		
+		<div class="borderTop">
+			<div class="span-6 colborder info prepend-1">
+				<p class="prepend-top">
+					<strong>
+					Created: 08/08/2024<br>
+					By: Promhuad<br>
+					Email: <a href="mailto:promhuadz@gmail.com">promhuadz@gmail.com</a>
+					</strong>
+				</p>
+			</div><!-- end div .span-6 -->		
+	
+			<div class="span-12 last">
+				<p class="prepend-top append-0">
+					Thank you for purchasing Cosmic Sell for Flutter ! This theme is designed to provide a seamless and visually appealing mobile experience. It includes a range of components, JSON integration, and customizable options to suit your needs..
+				 If you have any questions that are beyond the scope of this help file, please feel free to email via my user page contact form <a href="http://themeforest.net/user/promhuadz">here</a>. Thanks so much!</p>
+			</div>
+		</div><!-- end div .borderTop -->
+		<hr>
+	
+		
+		<h2 id="toc" class="alt">Table of Contents</h2>
+		<ol class="alpha">
+			<li><a href="#a">Getting Started</a></li>
+			<li><a href="#b">Features</a></li>
+			<li><a href="#c">Folder Structure</a></li>
+			<li><a href="#d">Customization</a></li>
+			<li><a href="#e">JSON Integration</a></li>
+			<li><a href="#f">Support</a></li>
+
+		</ol>
+		
+		<hr>
+		
+		<h3 id="a"><strong>A) Getting Started</strong> - <a href="#toc">top</a></h3>
+	
+		<h4>	To get started with COSMIC Sell UI Template, follow these steps:</h4>
+		
+		<div>
+			<strong> 1.Prerequisites:</strong>
+		</div>
+		<ul>
+			<li>Ensure you have Flutter installed. You can download it from Flutter's <a href="https://flutter.dev" target="_blank" >official site</a>.</li>
+			<li>Ensure you have an IDE like Android Studio, VS Code, or IntelliJ IDEA.</li>
+		</ul>
+	
+		<div>
+			<strong>2.Clone or Download the Theme:</strong>
+		</div>
+		<ul>
+			
+			<li>Download the theme files from CodeCanyon.
+			</li>
+			<li>
+				Extract the ZIP file to a location of your choice.
+			</li>
+		</ul>
+
+		<div>
+			<strong>3.Open the Project:</strong>
+		</div>
+		
+		 <ul>
+			<li>Open the project directory in your preferred IDE.</li>
+			<li>In terminal run <code>flutter pub get</code> </li>
+			<li>Then <code>flutter run</code></li>
+		 </ul>
+
+		 <!-- Section B -->
+
+		<hr>
+		
+		<h3 id="b"><strong>B) Features</strong> - <a href="#toc">top</a></h3>
+		
+		<ui>
+			<li>Modern UI Components: Includes various pre-designed components such as buttons, Heading, Row , Card , etc. </li>
+			<li>Easy JSON Integration: Fetch and display data effortlessly using JSON. </li>
+			<li>Customizable: Easily change colors, fonts, and other style elements. </li>
+			<li>Responsive Design: Optimized for both iOS and Android platforms. </li>
+			<li>Well-documented Code: Clean and well-commented code for easy understanding and modification. </li>
+			
+		</ul>
+		  
+		<br>
+		
+		<hr>
+		
+		<h3 id="c"><strong>C) Folder Structure</strong> - <a href="#toc">top</a></h3>
+		
+
+		
+		<pre>
+/sell
+│
+├── /lib              # Main code folder
+│   ├── /components   # Reusable UI components
+│   ├── /{screenName}     # App screens
+│   ├── /models       # Data models
+│   ├── constant.dart # Customize ui like color,border,padding
+│   └── main.dart     # Entry point of the app
+		
+│
+├── /assets           # Asset files (images, etc.) and  JSON files for data integration
+│
+└── pubspec.yaml      # Pubspec file for dependencies
+		</pre>
+		
+		
+		
+		<hr>
+		
+		<h3 id="d"><strong>D) Customization</strong> - <a href="#toc">top</a></h3>
+		
+		<p>I've used the following images, icons or other files as listed.
+<pre>
+Changing Theme Colors
+	To change the theme colors of the app, follow these steps:
+	
+	Open the constant.dart file located in the /lib folder.
+	Locate the ThemeData configuration.
+	Update the <code>appPrimaryColor</code> values to your preferred colors.
+
+Updating UI Components
+	To update any UI component:
+	
+	NaviSell to the /lib/components folder.
+	Open the file corresponding to the component you want to modify.
+	Make your changes and save the file.
+
+Update Screens
+	to update any screen 
+
+	Navigate to the /lib folder.
+	Open the file corresponding to the component you want to modify.
+	Make your changes and save the file.
+</pre>
+		<hr>
+
+		<h3 id="e"><strong>E) JSON Integration </strong> - <a href="#toc">top</a></h3>
+<pre>
+The template includes easy integration with JSON data. Follow these steps to connect your app with JSON:
+
+Add JSON Files: Place your JSON files in the /assets folder.
+
+Load JSON Data:
+- make sure you adding loading asset json file in pubspec.yml 
+then 
+Open the Product Screen in lib/views/product/index in file you will see loadJson functiion you can use this function to load json
+Display Data: Use the provided data models and components to fetch and display the data on the desired screens.
+- if you need to load json from http you should understand fetch data from internet flutter <a href="https://docs.flutter.dev/cookbook/networking/fetch-data" >here</a>
+</pre>
+<h3 id="f"><strong>E) Support </strong> - <a href="#toc">top</a></h3>
+If you have a problem or question you can contact me by email  promhuadz@gmail.com
+		
+		<p>Once again, thank you so much for purchasing this theme. As I said at the beginning, I'd be glad to help you if you have any questions relating to this theme. No guarantees, but I'll do my best to assist. If you have a more general question relating to the themes on ThemeForest, you might consider visiting the forums and asking your question in the "Item Discussion" section.</p> 
+		
+		<p class="append-bottom alt large"><strong>Promhuad</strong></p>
+		<p><a href="#toc">Go To Table of Contents</a></p>
+		
+		<hr class="space">
+	</div><!-- end div .container -->
+</body>
+</html>

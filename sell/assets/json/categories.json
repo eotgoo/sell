@@ -1,0 +1,24 @@
+{
+    "categories": [
+        {
+            "id": "1",
+            "name": "Sport",
+            "image": "assets/images/c-1.png"
+        },
+        {
+            "id": "2",
+            "name": "Phone & Tablet",
+            "image": "assets/images/c-2.webp"
+        },
+        {
+            "id": "3",
+            "name": "Computer & Laptop",
+            "image": "assets/images/c-3.avif"
+        },
+        {
+            "id": "4",
+            "name": "Gaming & Accessories",
+            "image": "assets/images/c-4.jpg"
+        }
+    ]
+}

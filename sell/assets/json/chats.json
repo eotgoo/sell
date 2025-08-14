@@ -1,0 +1,22 @@
+{
+    "chats": [
+        {
+            "icon": "assets/icon-nike.jpg",
+            "name": "NIKE OFFICIAL STORE",
+            "text": "Extra 25% Off: New Styles Added",
+            "created_at": "16/12"
+        },
+        {
+            "icon": "assets/icon-adidas.jpg",
+            "name": "ADIDAS OFFICIAL STORE",
+            "text": "Sale up to 40% off. Buy 2, Get EXTRA 30% off on selected items. Ends 9 August 2024",
+            "created_at": "11/09"
+        },
+        {
+            "icon": "assets/icon-popmart.jpg",
+            "name": "POPMART OFFICIAL STORE",
+            "text": "SKULLPANDA The Ink Plum Blossom Series Figures",
+            "created_at": "10/02"
+        }
+    ]
+}

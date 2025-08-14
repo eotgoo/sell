@@ -1,0 +1,16 @@
+{
+    "messages": [
+        {
+            "float": "LEFT",
+            "text": "Hi Bob, how are you?"
+        },
+        {
+            "float": "RIGHT",
+            "text": "Hello Alice, I'm good! How about you?"
+        },
+        {
+            "float": "LEFT",
+            "text": "I'm doing well, thanks for asking!"
+        }
+    ]
+}
